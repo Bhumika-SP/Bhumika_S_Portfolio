@@ -25,22 +25,22 @@ const Footer: React.FC = () => {
           <div className="md:col-span-2">
             <Link to="/" className="flex items-center gap-2 text-xl font-heading font-bold text-white mb-4">
               <Code className="text-neon-blue" size={28} />
-              <span>Nikhil</span>
+              <span>Bhumika S</span>
             </Link>
             <p className="text-gray-400 mb-6">
               Building beautiful, functional, and user-friendly applications with modern technologies.
             </p>
             <div className="flex space-x-4">
-              <a href="https://github.com/iamnikhilh" className="text-gray-400 hover:text-neon-blue transition-colors" aria-label="GitHub">
+              <a href="https://github.com/Bhumika-SP" className="text-gray-400 hover:text-neon-blue transition-colors" aria-label="GitHub">
                 <Github size={20} />
               </a>
-              <a href="https://www.linkedin.com/in/nikhil-halladamani-183a372b3/" className="text-gray-400 hover:text-neon-blue transition-colors" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/bhumika-s-7182b1260/" className="text-gray-400 hover:text-neon-blue transition-colors" aria-label="LinkedIn">
                 <Linkedin size={20} />
               </a>
               {/* <a href="" className="text-gray-400 hover:text-neon-purple transition-colors" aria-label="Twitter">
                 <Twitter size={20} />
               </a> */}
-              <a href="mailto:nikhilhalladamani3@gmail.com" className="text-gray-400 hover:text-neon-pink transition-colors" aria-label="Email">
+              <a href="mailto:bhumikasp.2004@gmail.com" className="text-gray-400 hover:text-neon-pink transition-colors" aria-label="Email">
                 <Mail size={20} />
               </a>
             </div>
@@ -62,11 +62,11 @@ const Footer: React.FC = () => {
             <h3 className="text-white font-heading font-medium text-lg mb-4">Contact</h3>
             <ul className="space-y-2">
               <li className="text-gray-400">
-                <a href="mailto:nikhilhalladamani3@gmail.com" className="hover:text-neon-blue transition-colors">
-                  nikhilhalladamani3@gmail.com
+                <a href="mailto:bhumikasp.2004@gmail.com" className="hover:text-neon-blue transition-colors">
+                  bhumikasp.2004@gmail.com
                 </a>
               </li>
-               <li className="text-gray-400">+91 6360151751</li>
+               <li className="text-gray-400">+91 8431465524</li>
               <li className="text-gray-400">Bengaluru, Karnataka</li>
               <li className="text-gray-400">Available for work</li>
             </ul>
@@ -75,7 +75,7 @@ const Footer: React.FC = () => {
 
         <div className="border-t border-gray-800 mt-10 pt-6 flex flex-col md:flex-row items-center justify-between">
           <p className="text-gray-500 text-sm mb-4 md:mb-0">
-            © {new Date().getFullYear()} Nikhil. All rights reserved.
+            © {new Date().getFullYear()} Bhumika S. All rights reserved.
           </p>
           <button 
             onClick={scrollToTop}

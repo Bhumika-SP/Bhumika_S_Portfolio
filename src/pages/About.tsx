@@ -26,8 +26,8 @@ const About: React.FC = () => {
               <div className="relative">
                 <div className="aspect-[3/4] rounded-2xl overflow-hidden border-2 border-neon-blue">
                   <img 
-                    src="https://images.pexels.com/photos/32382750/pexels-photo-32382750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" 
-                    alt="Nikhil Profile" 
+                    src="/imgs/image.png" 
+                    alt="Bhumika Profile" 
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -37,7 +37,7 @@ const About: React.FC = () => {
               
               <div className="mt-8">
                 <Button 
-                  href="https://drive.google.com/file/d/10bc8aBC2vx9xLJNZY7MYQ38h0FiUokcj/view?usp=drive_link"
+                  href="https://drive.google.com/file/d/1eDgWnImTud_fQsbZ8BDCeh5MSVMBnzal/view?usp=sharing"
                   variant="primary"
                   icon={<Download size={20} />}
                   iconPosition="left"
@@ -60,7 +60,7 @@ const About: React.FC = () => {
               <h3 className="text-2xl font-heading font-semibold mb-4">Who I Am</h3>
               <div className="space-y-4 text-gray-300">
                 <p>
-                  I'm Nikhil, a 3rd-year computer science student focused on building efficient software.
+                  I'm Bhumika, a Computer Science and Engineering student focused on building efficient software.
                 </p>
                 <p>
                   I enjoy working with Java and Spring Boot on the backend, and JavaScript with React on the frontend.
@@ -82,42 +82,13 @@ const About: React.FC = () => {
               <div className="card border-gray-800 mb-6">
                 <div className="flex items-center mb-2">
                   <Award className="text-neon-purple mr-2" size={20} />
-                  <h4 className="font-heading font-medium">Bachelor of Science in Computer Science</h4>
+                  <h4 className="font-heading font-medium">Bachelor of Engineering in Computer Science</h4>
                 </div>
                 <p className="text-neon-blue mb-1">Rajarajeswari College of Engineering</p>
                 <p className="text-sm text-gray-400">2022 - 2026</p>
-                <p className="text-gray-300 mt-1">Grade: 8.8 (Current)</p>
+                <p className="text-gray-300 mt-1">Grade: 8.38/10 (Current)</p>
                 <p className="mt-3 text-gray-300">
-                  Graduating. Specialized in Human-Computer Interaction and Web Technologies. 
-                  Completed a senior project on accessible web design that received department recognition.
-                </p>
-              </div>
-
-              {/* Pre University */}
-              <div className="card border-gray-800 mb-6">
-                <div className="flex items-center mb-2">
-                  <Award className="text-neon-purple mr-2" size={20} />
-                  <h4 className="font-heading font-medium">Pre University (Science)</h4>
-                </div>
-                <p className="text-neon-blue mb-1">KLE's P C Jabin College of Science</p>
-                <p className="text-sm text-gray-400">2020 - 2022</p>
-                <p className="text-gray-300 mt-1">Score: 88%</p>
-                <p className="mt-3 text-gray-300">
-                  Focused on Physics, Chemistry, and Mathematics with a strong academic record.
-                </p>
-              </div>
-
-              {/* Schooling */}
-              <div className="card border-gray-800">
-                <div className="flex items-center mb-2">
-                  <Award className="text-neon-purple mr-2" size={20} />
-                  <h4 className="font-heading font-medium">Schooling</h4>
-                </div>
-                <p className="text-neon-blue mb-1">R N S Vidyaniketan</p>
-                <p className="text-sm text-gray-400">2011 - 2020</p>
-                <p className="text-gray-300 mt-1">Score: 87.2%</p>
-                <p className="mt-3 text-gray-300">
-                  Completed high school with distinctions in Science and Mathematics.
+                  A motivated Computer Science student with hands-on experience in Java, Data Structures, and Web Development. I consistently practice coding and build projects to strengthen my problem-solving and development skills.
                 </p>
               </div>
             </motion.div>

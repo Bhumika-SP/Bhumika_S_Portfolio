@@ -10,14 +10,14 @@ const Contact: React.FC = () => {
     {
       icon: <Mail size={20} className="text-neon-blue" />,
       label: 'Email',
-      value: 'nikhilhalladamani3@gmail.com',
-      href: 'mailto:nikhilhalladamani3@gmail.com'
+      value: 'bhumikasp.2004@gmail.com',
+      href: 'mailto:bhumikasp.2004@gmail.com'
     },
     {
       icon: <Phone size={20} className="text-neon-purple" />,
       label: 'Phone',
-      value: '+91 6360151751',
-      href: 'tel:+91 6360151751'
+      value: '+91 8431465524',
+      href: 'tel:+91 8431465524'
     },
     {
       icon: <MapPin size={20} className="text-neon-pink" />,
@@ -35,12 +35,7 @@ const Contact: React.FC = () => {
     {
       icon: <Linkedin size={20} />,
       label: 'LinkedIn',
-      href: 'https://linkedin.com/in/nikhil-halladamani'
-    },
-    {
-      icon: <Twitter size={20} />,
-      label: 'Twitter',
-      href: 'https://x.com/iamnikhilh1'
+      href: 'https://www.linkedin.com/in/bhumika-s-7182b1260/'
     }
   ];
 

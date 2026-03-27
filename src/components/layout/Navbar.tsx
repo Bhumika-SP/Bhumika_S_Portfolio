@@ -38,7 +38,7 @@ const Navbar: React.FC = () => {
             onClick={closeMenu}
           >
             <Code className="text-neon-blue" size={28} />
-            <span>Nikhil S H</span>
+            <span>Bhumika S</span>
           </Link>
 
           {/* Desktop Navigation */}

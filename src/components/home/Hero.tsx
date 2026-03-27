@@ -26,7 +26,7 @@ const Hero: React.FC = () => {
             <div className="mb-6">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold mb-4">
                 <span className="block">Hi, I'm</span>
-                <span className="text-white text-glow">Nikhil S H</span>
+                <span className="text-white text-glow">Bhumika S</span>
                 <span className="block mt-2">👋</span>
               </h1>
               <div className="text-xl md:text-2xl text-gray-300 h-12">
@@ -63,7 +63,7 @@ const Hero: React.FC = () => {
                 View Projects
               </Button>
               <Button 
-                href="https://drive.google.com/file/d/10bc8aBC2vx9xLJNZY7MYQ38h0FiUokcj/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1eDgWnImTud_fQsbZ8BDCeh5MSVMBnzal/view?usp=sharing"
                 variant="outline"
                 icon={<Download size={20} />}
                 iconPosition="left"
@@ -72,7 +72,7 @@ const Hero: React.FC = () => {
                 Download Resume
               </Button>
               <Button 
-                href="https://github.com/iamnikhilh"
+                href="https://github.com/Bhumika-SP"
                 variant="secondary"
                 icon={<Github size={20} />}
                 iconPosition="left"
