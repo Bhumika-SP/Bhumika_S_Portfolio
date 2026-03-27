@@ -3,7 +3,7 @@ import PageTransition from '../components/ui/PageTransition';
 import SectionTitle from '../components/ui/SectionTitle';
 import TimelineItem from '../components/experience/TimelineItem';
 import { experiences } from '../data/experiences';
-import { Briefcase } from 'lucide-react';
+
 
 const Experience: React.FC = () => {
   return (
@@ -16,14 +16,7 @@ const Experience: React.FC = () => {
           className="max-w-xl mx-auto"
         />
 
-        <div className="flex items-center justify-center mb-10">
-          <span className="p-4 rounded-full bg-neon-purple/10 text-neon-purple mr-3">
-            <Briefcase size={24} />
-          </span>
-          <h3 className="text-xl font-heading font-medium">
-            {experiences.length}+ years of experience
-          </h3>
-        </div>
+
 
         <div className="relative pb-12">
           {experiences.map((experience, index) => (
